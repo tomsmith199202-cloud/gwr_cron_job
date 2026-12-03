@@ -3237,7 +3237,7 @@
     "headcode": "1B38",
     "serviceGroup": "EF02",
     "origin": "PADTON",
-    "destination": "SWANSEA",
+    "destination": "PTALBOT",
     "departure": "22:49"
   },
   "G14949": {
@@ -4574,7 +4574,7 @@
     "headcode": "2C44",
     "serviceGroup": "EF11",
     "origin": "EXETRSD",
-    "destination": "PLYMTH",
+    "destination": "PENZNCE",
     "departure": "21:31"
   },
   "G15178": {
@@ -4715,7 +4715,7 @@
     "serviceGroup": "EF10",
     "origin": "BRSTLTM",
     "destination": "EXETRSD",
-    "departure": "23:00"
+    "departure": "23:05"
   },
   "G15201": {
     "headcode": "2E02",
@@ -5662,13 +5662,6 @@
     "destination": "PARR",
     "departure": "21:12"
   },
-  "G15442": {
-    "headcode": "2O07",
-    "serviceGroup": "EF13",
-    "origin": "BRSTLTM",
-    "destination": "SLSBRY",
-    "departure": "09:45"
-  },
   "G15443": {
     "headcode": "2O09",
     "serviceGroup": "EF03",
@@ -5885,13 +5878,6 @@
     "origin": "WORCSSH",
     "destination": "BRSTLTM",
     "departure": "22:38"
-  },
-  "G15486": {
-    "headcode": "2T55",
-    "serviceGroup": "EF13",
-    "origin": "WSTBRYW",
-    "destination": "BRSTLTM",
-    "departure": "08:41"
   },
   "G15487": {
     "headcode": "2T59",
@@ -6127,9 +6113,9 @@
   "G15526": {
     "headcode": "2V69",
     "serviceGroup": "EF13",
-    "origin": "YOVILPM",
+    "origin": "CCARY",
     "destination": "GLOSTER",
-    "departure": "06:18"
+    "departure": "06:32"
   },
   "G15527": {
     "headcode": "2V72",
@@ -6639,7 +6625,7 @@
     "headcode": "1C92",
     "serviceGroup": "EF04",
     "origin": "PADTON",
-    "destination": "PLYMTH",
+    "destination": "PENZNCE",
     "departure": "18:03"
   },
   "W34842": {
@@ -7486,15 +7472,15 @@
     "headcode": "1B36",
     "serviceGroup": "EF02",
     "origin": "PADTON",
-    "destination": "SWANSEA",
+    "destination": "PTALBOT",
     "departure": "21:48"
   },
   "W35431": {
     "headcode": "1L01",
     "serviceGroup": "EF02",
-    "origin": "SWANSEA",
+    "origin": "PTALBOT",
     "destination": "PADTON",
-    "departure": "03:46"
+    "departure": "04:05"
   },
   "W35432": {
     "headcode": "1L12",
@@ -9265,7 +9251,7 @@
     "serviceGroup": "EF13",
     "origin": "BRSTLTM",
     "destination": "FROME",
-    "departure": "23:41"
+    "departure": "23:45"
   },
   "Y41669": {
     "headcode": "2C77",
@@ -10901,9 +10887,9 @@
   "G14919": {
     "headcode": "1A69",
     "serviceGroup": "EF04",
-    "origin": "FROME",
+    "origin": "WSTBRYW",
     "destination": "PADTON",
-    "departure": "06:12"
+    "departure": "06:22"
   },
   "G14998": {
     "headcode": "1F02",
@@ -11030,6 +11016,20 @@
     "origin": "BRSTLTM",
     "destination": "WORCSSH",
     "departure": "06:08"
+  },
+  "G15441": {
+    "headcode": "2O07",
+    "serviceGroup": "EF13",
+    "origin": "BRSTLTM",
+    "destination": "SLSBRY",
+    "departure": "09:45"
+  },
+  "G15485": {
+    "headcode": "2T55",
+    "serviceGroup": "EF13",
+    "origin": "WSTBRYW",
+    "destination": "BRSTLTM",
+    "departure": "08:41"
   },
   "G14995": {
     "headcode": "1D41",
@@ -12186,13 +12186,6 @@
     "destination": "PADTON",
     "departure": "13:18"
   },
-  "V28487": {
-    "headcode": "2Z63",
-    "serviceGroup": "EF08",
-    "origin": "HNLYOT",
-    "destination": "MDNHEAD",
-    "departure": "20:40"
-  },
   "V38407": {
     "headcode": "2Z92",
     "serviceGroup": "EF11",
@@ -12326,46 +12319,18 @@
     "destination": "NRHFILT",
     "departure": "06:05"
   },
-  "V50040": {
-    "headcode": "2Z76",
-    "serviceGroup": "EF07",
-    "origin": "BSNGSTK",
-    "destination": "RDNGSTN",
-    "departure": "22:56"
-  },
-  "V50041": {
-    "headcode": "2Z74",
-    "serviceGroup": "EF07",
-    "origin": "BSNGSTK",
-    "destination": "RDNGSTN",
-    "departure": "22:35"
-  },
-  "V50042": {
-    "headcode": "2Z72",
-    "serviceGroup": "EF07",
-    "origin": "BSNGSTK",
-    "destination": "RDNGSTN",
-    "departure": "22:09"
-  },
-  "V50043": {
-    "headcode": "2Z44",
-    "serviceGroup": "EF12",
-    "origin": "PLYMTH",
-    "destination": "PENZNCE",
-    "departure": "23:08"
-  },
-  "V50044": {
-    "headcode": "2C92",
-    "serviceGroup": "EF04",
-    "origin": "PLYMTH",
-    "destination": "PENZNCE",
-    "departure": "21:23"
-  },
   "V55730": {
     "headcode": "2H05",
     "serviceGroup": "EF10",
     "origin": "NRHFILT",
     "destination": "BRSTLTM",
     "departure": "07:10"
+  },
+  "V28489": {
+    "headcode": "2A18",
+    "serviceGroup": "EF04",
+    "origin": "FROME",
+    "destination": "WSTBRYW",
+    "departure": "06:07"
   }
 }
