@@ -1355,7 +1355,7 @@
     "serviceGroup": "EF05",
     "origin": "NEWBURY",
     "destination": "PADTON",
-    "departure": "09:52"
+    "departure": "09:50"
   },
   "W77112": {
     "headcode": "1K12",
@@ -8872,8 +8872,8 @@
     "headcode": "2T22",
     "serviceGroup": "EF07",
     "origin": "BEDYN",
-    "destination": "NEWBURY",
-    "departure": "16:02"
+    "destination": "NEWBRYR",
+    "departure": "16:01"
   },
   "W80215": {
     "headcode": "2T23",
@@ -8885,9 +8885,9 @@
   "W80216": {
     "headcode": "2T23",
     "serviceGroup": "EF07",
-    "origin": "NEWBURY",
+    "origin": "NEWBRYR",
     "destination": "BEDYN",
-    "departure": "16:23"
+    "departure": "16:24"
   },
   "W80219": {
     "headcode": "2T24",
@@ -12074,13 +12074,6 @@
     "destination": "MDNHEAD",
     "departure": "20:40"
   },
-  "V30976": {
-    "headcode": "1D47",
-    "serviceGroup": "EF03",
-    "origin": "OXFD",
-    "destination": "PADTON",
-    "departure": "00:11"
-  },
   "W76571": {
     "headcode": "1B01",
     "serviceGroup": "EF02",
@@ -12148,7 +12141,7 @@
     "headcode": "2H75",
     "serviceGroup": "EF08",
     "origin": "HNLYOT",
-    "destination": "RDNGSTN",
+    "destination": "TWYFORD",
     "departure": "00:18"
   },
   "W79200": {
@@ -12255,5 +12248,54 @@
     "origin": "PADTON",
     "destination": "RDNGSTN",
     "departure": "00:53"
+  },
+  "V30975": {
+    "headcode": "1D47",
+    "serviceGroup": "EF03",
+    "origin": "OXFD",
+    "destination": "PADTON",
+    "departure": "00:11"
+  },
+  "V54101": {
+    "headcode": "1Z27",
+    "serviceGroup": "EF05",
+    "origin": "NEWBURY",
+    "destination": "PADTON",
+    "departure": "17:56"
+  },
+  "V54102": {
+    "headcode": "1Z25",
+    "serviceGroup": "EF05",
+    "origin": "NEWBURY",
+    "destination": "PADTON",
+    "departure": "16:32"
+  },
+  "V54103": {
+    "headcode": "1Z23",
+    "serviceGroup": "EF05",
+    "origin": "NEWBURY",
+    "destination": "PADTON",
+    "departure": "15:55"
+  },
+  "V54104": {
+    "headcode": "1Z10",
+    "serviceGroup": "EF05",
+    "origin": "PADTON",
+    "destination": "NEWBURY",
+    "departure": "11:12"
+  },
+  "V54105": {
+    "headcode": "1Z08",
+    "serviceGroup": "EF05",
+    "origin": "PADTON",
+    "destination": "NEWBURY",
+    "departure": "10:12"
+  },
+  "V54106": {
+    "headcode": "1Z06",
+    "serviceGroup": "EF05",
+    "origin": "PADTON",
+    "destination": "NEWBURY",
+    "departure": "09:06"
   }
 }
