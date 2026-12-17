@@ -1355,7 +1355,7 @@
     "serviceGroup": "EF05",
     "origin": "NEWBURY",
     "destination": "PADTON",
-    "departure": "09:50"
+    "departure": "09:52"
   },
   "W77112": {
     "headcode": "1K12",
@@ -7993,13 +7993,6 @@
     "destination": "SLSBRY",
     "departure": "05:23"
   },
-  "W79871": {
-    "headcode": "2O07",
-    "serviceGroup": "EF13",
-    "origin": "BRSTLTM",
-    "destination": "SLSBRY",
-    "departure": "09:45"
-  },
   "W79875": {
     "headcode": "2O09",
     "serviceGroup": "EF03",
@@ -8872,8 +8865,8 @@
     "headcode": "2T22",
     "serviceGroup": "EF07",
     "origin": "BEDYN",
-    "destination": "NEWBRYR",
-    "departure": "16:01"
+    "destination": "NEWBURY",
+    "departure": "16:02"
   },
   "W80215": {
     "headcode": "2T23",
@@ -8885,9 +8878,9 @@
   "W80216": {
     "headcode": "2T23",
     "serviceGroup": "EF07",
-    "origin": "NEWBRYR",
+    "origin": "NEWBURY",
     "destination": "BEDYN",
-    "departure": "16:24"
+    "departure": "16:23"
   },
   "W80219": {
     "headcode": "2T24",
@@ -9133,13 +9126,6 @@
     "origin": "WORCSSH",
     "destination": "BRSTLTM",
     "departure": "22:38"
-  },
-  "W80313": {
-    "headcode": "2T55",
-    "serviceGroup": "EF13",
-    "origin": "WSTBRYW",
-    "destination": "BRSTLTM",
-    "departure": "08:41"
   },
   "W80317": {
     "headcode": "2T59",
@@ -12067,13 +12053,6 @@
     "destination": "WSMARE",
     "departure": "17:46"
   },
-  "V30971": {
-    "headcode": "2Z63",
-    "serviceGroup": "EF08",
-    "origin": "HNLYOT",
-    "destination": "MDNHEAD",
-    "departure": "20:40"
-  },
   "W76571": {
     "headcode": "1B01",
     "serviceGroup": "EF02",
@@ -12249,53 +12228,25 @@
     "destination": "RDNGSTN",
     "departure": "00:53"
   },
-  "V30975": {
+  "V30974": {
     "headcode": "1D47",
     "serviceGroup": "EF03",
     "origin": "OXFD",
     "destination": "PADTON",
     "departure": "00:11"
   },
-  "V54101": {
-    "headcode": "1Z27",
-    "serviceGroup": "EF05",
-    "origin": "NEWBURY",
-    "destination": "PADTON",
-    "departure": "17:56"
+  "W79870": {
+    "headcode": "2O07",
+    "serviceGroup": "EF13",
+    "origin": "BRSTLTM",
+    "destination": "SLSBRY",
+    "departure": "09:45"
   },
-  "V54102": {
-    "headcode": "1Z25",
-    "serviceGroup": "EF05",
-    "origin": "NEWBURY",
-    "destination": "PADTON",
-    "departure": "16:32"
-  },
-  "V54103": {
-    "headcode": "1Z23",
-    "serviceGroup": "EF05",
-    "origin": "NEWBURY",
-    "destination": "PADTON",
-    "departure": "15:55"
-  },
-  "V54104": {
-    "headcode": "1Z10",
-    "serviceGroup": "EF05",
-    "origin": "PADTON",
-    "destination": "NEWBURY",
-    "departure": "11:12"
-  },
-  "V54105": {
-    "headcode": "1Z08",
-    "serviceGroup": "EF05",
-    "origin": "PADTON",
-    "destination": "NEWBURY",
-    "departure": "10:12"
-  },
-  "V54106": {
-    "headcode": "1Z06",
-    "serviceGroup": "EF05",
-    "origin": "PADTON",
-    "destination": "NEWBURY",
-    "departure": "09:06"
+  "W80312": {
+    "headcode": "2T55",
+    "serviceGroup": "EF13",
+    "origin": "WSTBRYW",
+    "destination": "BRSTLTM",
+    "departure": "08:41"
   }
 }
