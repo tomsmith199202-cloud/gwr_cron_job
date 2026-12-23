@@ -10224,7 +10224,7 @@
     "serviceGroup": "EF02",
     "origin": "PADTON",
     "destination": "CRDFCEN",
-    "departure": "09:18"
+    "departure": "09:15"
   },
   "Y02247": {
     "headcode": "1B22",
@@ -10944,7 +10944,7 @@
     "headcode": "2C97",
     "serviceGroup": "EF10",
     "origin": "BRSTLTM",
-    "destination": "EXETRSD",
+    "destination": "TAUNTON",
     "departure": "23:05"
   },
   "Y02369": {
