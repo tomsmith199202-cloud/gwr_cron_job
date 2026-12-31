@@ -199,7 +199,7 @@
     "headcode": "1A40",
     "serviceGroup": "EF01",
     "origin": "BRSTLTM",
-    "destination": "RDNGSTN",
+    "destination": "PADTON",
     "departure": "22:50"
   },
   "W76509": {
@@ -654,7 +654,7 @@
     "headcode": "1C31",
     "serviceGroup": "EF01",
     "origin": "RDNGSTN",
-    "destination": "WSMARE",
+    "destination": "BRSTLTM",
     "departure": "19:53"
   },
   "W76724": {
@@ -688,9 +688,9 @@
   "W76736": {
     "headcode": "1C37",
     "serviceGroup": "EF01",
-    "origin": "RDNGSTN",
+    "origin": "PADTON",
     "destination": "BRSTLTM",
-    "departure": "22:55"
+    "departure": "22:28"
   },
   "W76739": {
     "headcode": "1C38",
@@ -808,7 +808,7 @@
     "headcode": "1C98",
     "serviceGroup": "EF04",
     "origin": "RDNGSTN",
-    "destination": "PLYMTH",
+    "destination": "EXETRSD",
     "departure": "21:28"
   },
   "W76839": {
@@ -997,7 +997,7 @@
     "headcode": "1D45",
     "serviceGroup": "EF05",
     "origin": "OXFD",
-    "destination": "RDNGSTN",
+    "destination": "PADTON",
     "departure": "23:06"
   },
   "W76924": {
@@ -1109,7 +1109,7 @@
     "headcode": "1F33",
     "serviceGroup": "EF13",
     "origin": "CRDFCEN",
-    "destination": "PHBR",
+    "destination": "BRSTLTM",
     "departure": "20:30"
   },
   "W77043": {
@@ -1458,9 +1458,9 @@
   "W77147": {
     "headcode": "1K32",
     "serviceGroup": "EF05",
-    "origin": "RDNGSTN",
-    "destination": "NEWBURY",
-    "departure": "22:59"
+    "origin": "PADTON",
+    "destination": "BEDYN",
+    "departure": "22:30"
   },
   "W77148": {
     "headcode": "1K35",
@@ -1662,7 +1662,7 @@
     "headcode": "1L36",
     "serviceGroup": "EF02",
     "origin": "SWANSEA",
-    "destination": "BRSTPWY",
+    "destination": "PADTON",
     "departure": "20:23"
   },
   "W77209": {
@@ -2047,21 +2047,21 @@
     "headcode": "1O92",
     "serviceGroup": "EF09",
     "origin": "RDNG4AB",
-    "destination": "REIGATE",
+    "destination": "GUILDFD",
     "departure": "20:54"
   },
   "W77387": {
     "headcode": "1O94",
     "serviceGroup": "EF09",
     "origin": "RDNG4AB",
-    "destination": "REIGATE",
+    "destination": "GTWK",
     "departure": "21:35"
   },
   "W77389": {
     "headcode": "1O96",
     "serviceGroup": "EF09",
     "origin": "RDNG4AB",
-    "destination": "REIGATE",
+    "destination": "GTWK",
     "departure": "23:33"
   },
   "W77393": {
@@ -2187,7 +2187,7 @@
     "headcode": "1P46",
     "serviceGroup": "EF03",
     "origin": "HEREFRD",
-    "destination": "RDNGSTN",
+    "destination": "WORCSSH",
     "departure": "22:00"
   },
   "W77437": {
@@ -2439,7 +2439,7 @@
     "headcode": "1V66",
     "serviceGroup": "EF09",
     "origin": "REIGATE",
-    "destination": "RDNG4AB",
+    "destination": "RDNGSTN",
     "departure": "20:45"
   },
   "W77556": {
@@ -2466,9 +2466,9 @@
   "W77564": {
     "headcode": "1V71",
     "serviceGroup": "EF09",
-    "origin": "REIGATE",
+    "origin": "GTWK",
     "destination": "RDNG4AB",
-    "departure": "23:39"
+    "departure": "23:22"
   },
   "W77576": {
     "headcode": "1W02",
@@ -2585,16 +2585,16 @@
   "W77614": {
     "headcode": "1W43",
     "serviceGroup": "EF03",
-    "origin": "RDNGSTN",
+    "origin": "PADTON",
     "destination": "WORCSSH",
-    "departure": "22:18"
+    "departure": "21:53"
   },
   "W77615": {
     "headcode": "1W45",
     "serviceGroup": "EF03",
-    "origin": "RDNGSTN",
+    "origin": "PADTON",
     "destination": "WORCPHL",
-    "departure": "23:32"
+    "departure": "22:51"
   },
   "W77624": {
     "headcode": "2A01",
@@ -3986,7 +3986,7 @@
     "headcode": "2B85",
     "serviceGroup": "EF11",
     "origin": "EXETERC",
-    "destination": "BRNSTPL",
+    "destination": "EXETRSD",
     "departure": "20:19"
   },
   "W78113": {
@@ -4000,7 +4000,7 @@
     "headcode": "2B86",
     "serviceGroup": "EF11",
     "origin": "EXMOUTH",
-    "destination": "CREDITN",
+    "destination": "EXETRSD",
     "departure": "20:55"
   },
   "W78116": {
@@ -4217,14 +4217,14 @@
     "headcode": "2C87",
     "serviceGroup": "EF10",
     "origin": "CRDFCEN",
-    "destination": "PENZNCE",
+    "destination": "PLYMTH",
     "departure": "17:58"
   },
   "W78255": {
     "headcode": "2C91",
     "serviceGroup": "EF10",
     "origin": "CRDFCEN",
-    "destination": "TAUNTON",
+    "destination": "BRSTLTM",
     "departure": "20:00"
   },
   "W78258": {
@@ -4700,14 +4700,14 @@
     "headcode": "2F35",
     "serviceGroup": "EF11",
     "origin": "PAIGNTN",
-    "destination": "EXMOUTH",
+    "destination": "EXETRSD",
     "departure": "20:56"
   },
   "W78509": {
     "headcode": "2F36",
     "serviceGroup": "EF11",
     "origin": "PAIGNTN",
-    "destination": "EXMOUTH",
+    "destination": "EXETRSD",
     "departure": "21:40"
   },
   "W78511": {
@@ -6997,7 +6997,7 @@
     "serviceGroup": "EF07",
     "origin": "NEWBURY",
     "destination": "RDNGSTN",
-    "departure": "22:48"
+    "departure": "22:47"
   },
   "W79435": {
     "headcode": "2K60",
@@ -7016,9 +7016,9 @@
   "W79441": {
     "headcode": "2K61",
     "serviceGroup": "EF07",
-    "origin": "NEWBURY",
+    "origin": "BEDYN",
     "destination": "RDNGSTN",
-    "departure": "23:41"
+    "departure": "23:17"
   },
   "W79445": {
     "headcode": "2K62",
@@ -7214,7 +7214,7 @@
     "serviceGroup": "EF07",
     "origin": "OXFD",
     "destination": "DIDCOTP",
-    "departure": "16:37"
+    "departure": "16:36"
   },
   "W79553": {
     "headcode": "2L46",
@@ -7263,14 +7263,14 @@
     "serviceGroup": "EF07",
     "origin": "DIDCOTP",
     "destination": "OXFD",
-    "departure": "19:48"
+    "departure": "19:39"
   },
   "W79565": {
     "headcode": "2L63",
     "serviceGroup": "EF07",
     "origin": "OXFD",
     "destination": "DIDCOTP",
-    "departure": "21:03"
+    "departure": "21:02"
   },
   "W79568": {
     "headcode": "2L68",
@@ -7647,7 +7647,7 @@
     "headcode": "2M72",
     "serviceGroup": "EF07",
     "origin": "DIDCOTP",
-    "destination": "BNBR",
+    "destination": "OXFD",
     "departure": "22:31"
   },
   "W79704": {
@@ -7682,7 +7682,7 @@
     "headcode": "2M95",
     "serviceGroup": "EF13",
     "origin": "PHBR",
-    "destination": "WSTBRYW",
+    "destination": "BRSTLTM",
     "departure": "21:23"
   },
   "W79714": {
@@ -7978,13 +7978,6 @@
     "origin": "WSTBRYW",
     "destination": "SLSBRY",
     "departure": "05:23"
-  },
-  "W79871": {
-    "headcode": "2O07",
-    "serviceGroup": "EF13",
-    "origin": "BRSTLTM",
-    "destination": "SLSBRY",
-    "departure": "09:45"
   },
   "W79875": {
     "headcode": "2O09",
@@ -8320,7 +8313,7 @@
     "serviceGroup": "EF05",
     "origin": "DIDCOTP",
     "destination": "SLOUGH",
-    "departure": "16:42"
+    "departure": "16:41"
   },
   "W80015": {
     "headcode": "2P67",
@@ -9019,7 +9012,7 @@
     "headcode": "2T34",
     "serviceGroup": "EF07",
     "origin": "BEDYN",
-    "destination": "NEWBURY",
+    "destination": "RDNGSTN",
     "departure": "22:25"
   },
   "W80268": {
@@ -9033,7 +9026,7 @@
     "headcode": "2T36",
     "serviceGroup": "EF11",
     "origin": "EXMOUTH",
-    "destination": "PAIGNTN",
+    "destination": "EXETRSD",
     "departure": "21:26"
   },
   "W80273": {
@@ -9110,7 +9103,7 @@
     "headcode": "2T53",
     "serviceGroup": "EF10",
     "origin": "GTMLVRN",
-    "destination": "BRSTLTM",
+    "destination": "GLOSTER",
     "departure": "21:15"
   },
   "W80310": {
@@ -9119,13 +9112,6 @@
     "origin": "WORCSSH",
     "destination": "BRSTLTM",
     "departure": "22:38"
-  },
-  "W80313": {
-    "headcode": "2T55",
-    "serviceGroup": "EF13",
-    "origin": "WSTBRYW",
-    "destination": "BRSTLTM",
-    "departure": "08:41"
   },
   "W80317": {
     "headcode": "2T59",
@@ -9439,7 +9425,7 @@
     "headcode": "2U32",
     "serviceGroup": "EF11",
     "origin": "PAIGNTN",
-    "destination": "CRDFCEN",
+    "destination": "BRSTLTM",
     "departure": "18:51"
   },
   "W80483": {
@@ -10139,7 +10125,7 @@
     "headcode": "1A39",
     "serviceGroup": "EF04",
     "origin": "PENZNCE",
-    "destination": "RDNGSTN",
+    "destination": "BRSTLTM",
     "departure": "17:45"
   },
   "Y02230": {
@@ -10538,7 +10524,7 @@
     "headcode": "1F32",
     "serviceGroup": "EF13",
     "origin": "PHBR",
-    "destination": "CRDFCEN",
+    "destination": "BRSTLTM",
     "departure": "19:23"
   },
   "Y02302": {
@@ -10712,15 +10698,15 @@
   "Y02331": {
     "headcode": "1V70",
     "serviceGroup": "EF09",
-    "origin": "REIGATE",
-    "destination": "RDNG4AB",
-    "departure": "22:47"
+    "origin": "GTWK",
+    "destination": "RDNGSTN",
+    "departure": "22:30"
   },
   "Y02332": {
     "headcode": "1W05",
     "serviceGroup": "EF03",
     "origin": "RDNGSTN",
-    "destination": "HEREFRD",
+    "destination": "WORCSSH",
     "departure": "20:14"
   },
   "Y02333": {
@@ -10825,7 +10811,7 @@
     "headcode": "2C36",
     "serviceGroup": "EF13",
     "origin": "BRSTLTM",
-    "destination": "BATHSPA",
+    "destination": "WSTBRYW",
     "departure": "23:06"
   },
   "Y02349": {
@@ -10923,7 +10909,7 @@
     "headcode": "2C89",
     "serviceGroup": "EF10",
     "origin": "CRDFCEN",
-    "destination": "EXETRSD",
+    "destination": "TAUNTON",
     "departure": "19:00"
   },
   "Y02364": {
@@ -11007,7 +10993,7 @@
     "headcode": "2E28",
     "serviceGroup": "EF12",
     "origin": "PENZNCE",
-    "destination": "EXETRSD",
+    "destination": "PLYMTH",
     "departure": "19:15"
   },
   "Y02378": {
@@ -11091,7 +11077,7 @@
     "headcode": "2E78",
     "serviceGroup": "EF10",
     "origin": "BRSTLTM",
-    "destination": "WORCSSH",
+    "destination": "BRSTPWY",
     "departure": "21:00"
   },
   "Y02391": {
@@ -11672,7 +11658,7 @@
     "headcode": "2M73",
     "serviceGroup": "EF11",
     "origin": "PAIGNTN",
-    "destination": "BRSTLTM",
+    "destination": "EXETRSD",
     "departure": "21:09"
   },
   "Y02481": {
@@ -11833,7 +11819,7 @@
     "headcode": "2O98",
     "serviceGroup": "EF13",
     "origin": "BRSTLTM",
-    "destination": "WEYMTH",
+    "destination": "FROME",
     "departure": "20:50"
   },
   "Y02504": {
@@ -11903,7 +11889,7 @@
     "headcode": "2T34",
     "serviceGroup": "EF11",
     "origin": "BRNSTPL",
-    "destination": "PAIGNTN",
+    "destination": "EXETRSD",
     "departure": "19:42"
   },
   "Y02521": {
@@ -12228,6 +12214,20 @@
     "destination": "RDNGSTN",
     "departure": "01:27"
   },
+  "W79870": {
+    "headcode": "2O07",
+    "serviceGroup": "EF13",
+    "origin": "BRSTLTM",
+    "destination": "SLSBRY",
+    "departure": "09:45"
+  },
+  "W80312": {
+    "headcode": "2T55",
+    "serviceGroup": "EF13",
+    "origin": "WSTBRYW",
+    "destination": "BRSTLTM",
+    "departure": "08:41"
+  },
   "V03340": {
     "headcode": "1L28",
     "serviceGroup": "EF02",
@@ -12521,20 +12521,6 @@
     "origin": "NEWBURY",
     "destination": "BEDYN",
     "departure": "20:16"
-  },
-  "V34354": {
-    "headcode": "2T62",
-    "serviceGroup": "EF05",
-    "origin": "NEWBURY",
-    "destination": "BEDYN",
-    "departure": "23:39"
-  },
-  "V34355": {
-    "headcode": "2T61",
-    "serviceGroup": "EF07",
-    "origin": "BEDYN",
-    "destination": "NEWBURY",
-    "departure": "23:17"
   },
   "V34356": {
     "headcode": "2R75",
@@ -12830,26 +12816,12 @@
     "destination": "MDNHEAD",
     "departure": "05:04"
   },
-  "V34403": {
-    "headcode": "1Z93",
-    "serviceGroup": "EF01",
-    "origin": "EUSTON",
-    "destination": "BRSTLTM",
-    "departure": "19:52"
-  },
   "V34406": {
     "headcode": "1Z90",
     "serviceGroup": "EF01",
     "origin": "WSMARE",
     "destination": "EUSTON",
     "departure": "15:26"
-  },
-  "V34407": {
-    "headcode": "1Z89",
-    "serviceGroup": "EF01",
-    "origin": "EUSTON",
-    "destination": "BRSTLTM",
-    "departure": "17:52"
   },
   "V34415": {
     "headcode": "1Z81",
@@ -12858,40 +12830,12 @@
     "destination": "BRSTLTM",
     "departure": "13:53"
   },
-  "V34417": {
-    "headcode": "1Z79",
-    "serviceGroup": "EF01",
-    "origin": "EUSTON",
-    "destination": "BRSTLTM",
-    "departure": "12:53"
-  },
-  "V34418": {
-    "headcode": "1Z78",
-    "serviceGroup": "EF01",
-    "origin": "WSMARE",
-    "destination": "EUSTON",
-    "departure": "09:29"
-  },
   "V34420": {
     "headcode": "1Z76",
     "serviceGroup": "EF01",
     "origin": "BRSTLTM",
     "destination": "EUSTON",
     "departure": "09:00"
-  },
-  "V34427": {
-    "headcode": "1Z69",
-    "serviceGroup": "EF01",
-    "origin": "EUSTON",
-    "destination": "BRSTLTM",
-    "departure": "07:52"
-  },
-  "V34493": {
-    "headcode": "1Z28",
-    "serviceGroup": "EF13",
-    "origin": "BRSTLTM",
-    "destination": "CRDFCEN",
-    "departure": "19:58"
   },
   "V34495": {
     "headcode": "1U33",
@@ -12900,33 +12844,12 @@
     "destination": "BRSTPWY",
     "departure": "21:43"
   },
-  "V03329": {
-    "headcode": "1Z94",
-    "serviceGroup": "EF01",
-    "origin": "WSMARE",
-    "destination": "OXFD",
-    "departure": "17:29"
-  },
-  "V03546": {
-    "headcode": "1Z92",
-    "serviceGroup": "EF01",
-    "origin": "BRSTLTM",
-    "destination": "EUSTON",
-    "departure": "17:00"
-  },
   "V34409": {
     "headcode": "1Z87",
     "serviceGroup": "EF01",
     "origin": "EUSTON",
     "destination": "BRSTLTM",
     "departure": "16:53"
-  },
-  "V34410": {
-    "headcode": "1Z86",
-    "serviceGroup": "EF01",
-    "origin": "WSMARE",
-    "destination": "EUSTON",
-    "departure": "13:26"
   },
   "V34411": {
     "headcode": "1Z85",
@@ -12942,19 +12865,12 @@
     "destination": "EUSTON",
     "departure": "13:00"
   },
-  "V34413": {
-    "headcode": "1Z83",
+  "V34414": {
+    "headcode": "1Z82",
     "serviceGroup": "EF01",
-    "origin": "EUSTON",
-    "destination": "BRSTLTM",
-    "departure": "14:53"
-  },
-  "V34416": {
-    "headcode": "1Z80",
-    "serviceGroup": "EF01",
-    "origin": "BRSTLTM",
+    "origin": "WSMARE",
     "destination": "EUSTON",
-    "departure": "11:00"
+    "departure": "11:23"
   },
   "V34419": {
     "headcode": "1Z77",
@@ -12984,33 +12900,12 @@
     "destination": "EUSTON",
     "departure": "06:23"
   },
-  "V34425": {
-    "headcode": "1Z71",
-    "serviceGroup": "EF01",
-    "origin": "EUSTON",
-    "destination": "BRSTLTM",
-    "departure": "08:53"
-  },
   "V34426": {
     "headcode": "1Z70",
     "serviceGroup": "EF01",
     "origin": "BRSTLTM",
     "destination": "EUSTON",
     "departure": "05:47"
-  },
-  "V34428": {
-    "headcode": "1Z68",
-    "serviceGroup": "EF01",
-    "origin": "BRSTLTM",
-    "destination": "EUSTON",
-    "departure": "04:53"
-  },
-  "V34476": {
-    "headcode": "1Z37",
-    "serviceGroup": "EF02",
-    "origin": "EUSTON",
-    "destination": "CMTHN",
-    "departure": "10:36"
   },
   "V34525": {
     "headcode": "1D46",
@@ -13054,27 +12949,6 @@
     "destination": "RDNGSTN",
     "departure": "14:22"
   },
-  "V03346": {
-    "headcode": "1B38",
-    "serviceGroup": "EF02",
-    "origin": "RDNGSTN",
-    "destination": "SWANSEA",
-    "departure": "23:19"
-  },
-  "V03547": {
-    "headcode": "1Z74",
-    "serviceGroup": "EF01",
-    "origin": "TAUNTON",
-    "destination": "EUSTON",
-    "departure": "06:54"
-  },
-  "V03549": {
-    "headcode": "1Z56",
-    "serviceGroup": "EF02",
-    "origin": "CMTHN",
-    "destination": "EUSTON",
-    "departure": "16:19"
-  },
   "V03553": {
     "headcode": "1Z51",
     "serviceGroup": "EF02",
@@ -13095,20 +12969,6 @@
     "origin": "SWANSEA",
     "destination": "EUSTON",
     "departure": "13:22"
-  },
-  "V03560": {
-    "headcode": "1Z47",
-    "serviceGroup": "EF02",
-    "origin": "EUSTON",
-    "destination": "SWANSEA",
-    "departure": "15:36"
-  },
-  "V03561": {
-    "headcode": "1Z46",
-    "serviceGroup": "EF02",
-    "origin": "CMTHN",
-    "destination": "EUSTON",
-    "departure": "11:27"
   },
   "V03563": {
     "headcode": "1Z45",
@@ -13131,13 +12991,6 @@
     "destination": "SWANSEA",
     "departure": "11:36"
   },
-  "V03573": {
-    "headcode": "1Z34",
-    "serviceGroup": "EF02",
-    "origin": "SWANSEA",
-    "destination": "EUSTON",
-    "departure": "06:26"
-  },
   "V03575": {
     "headcode": "1Z33",
     "serviceGroup": "EF02",
@@ -13152,27 +13005,6 @@
     "destination": "RDNGSTN",
     "departure": "07:18"
   },
-  "V34405": {
-    "headcode": "1Z91",
-    "serviceGroup": "EF01",
-    "origin": "EUSTON",
-    "destination": "BRSTLTM",
-    "departure": "18:53"
-  },
-  "V34408": {
-    "headcode": "1Z88",
-    "serviceGroup": "EF01",
-    "origin": "BRSTLTM",
-    "destination": "EUSTON",
-    "departure": "15:00"
-  },
-  "V34414": {
-    "headcode": "1Z82",
-    "serviceGroup": "EF01",
-    "origin": "WSMARE",
-    "destination": "EUSTON",
-    "departure": "11:23"
-  },
   "V34432": {
     "headcode": "1Z58",
     "serviceGroup": "EF02",
@@ -13180,33 +13012,12 @@
     "destination": "EUSTON",
     "departure": "18:23"
   },
-  "V34440": {
-    "headcode": "1Z55",
-    "serviceGroup": "EF02",
-    "origin": "EUSTON",
-    "destination": "SWANSEA",
-    "departure": "19:39"
-  },
   "V34446": {
     "headcode": "1Z52",
     "serviceGroup": "EF02",
     "origin": "CMTHN",
     "destination": "EUSTON",
     "departure": "14:20"
-  },
-  "V34462": {
-    "headcode": "1Z44",
-    "serviceGroup": "EF02",
-    "origin": "SWANSEA",
-    "destination": "EUSTON",
-    "departure": "11:22"
-  },
-  "V34464": {
-    "headcode": "1Z43",
-    "serviceGroup": "EF02",
-    "origin": "EUSTON",
-    "destination": "SWANSEA",
-    "departure": "13:36"
   },
   "V34466": {
     "headcode": "1Z42",
@@ -13235,5 +13046,215 @@
     "origin": "SWANSEA",
     "destination": "EUSTON",
     "departure": "07:18"
+  },
+  "V03330": {
+    "headcode": "1Z94",
+    "serviceGroup": "EF01",
+    "origin": "WSMARE",
+    "destination": "OXFD",
+    "departure": "17:29"
+  },
+  "V03339": {
+    "headcode": "1U35",
+    "serviceGroup": "EF02",
+    "origin": "RDNGSTN",
+    "destination": "BRSTPWY",
+    "departure": "23:19"
+  },
+  "V03538": {
+    "headcode": "2Z28",
+    "serviceGroup": "EF11",
+    "origin": "PLYMTH",
+    "destination": "EXETRSD",
+    "departure": "21:25"
+  },
+  "V03541": {
+    "headcode": "2U34",
+    "serviceGroup": "EF10",
+    "origin": "TAUNTON",
+    "destination": "BRSTLTM",
+    "departure": "21:32"
+  },
+  "V03542": {
+    "headcode": "2P23",
+    "serviceGroup": "EF12",
+    "origin": "PENZNCE",
+    "destination": "PLYMTH",
+    "departure": "16:50"
+  },
+  "V03545": {
+    "headcode": "1Z92",
+    "serviceGroup": "EF01",
+    "origin": "BRSTLTM",
+    "destination": "EUSTON",
+    "departure": "17:00"
+  },
+  "V03549": {
+    "headcode": "1Z56",
+    "serviceGroup": "EF02",
+    "origin": "CMTHN",
+    "destination": "EUSTON",
+    "departure": "16:19"
+  },
+  "V03559": {
+    "headcode": "1Z47",
+    "serviceGroup": "EF02",
+    "origin": "EUSTON",
+    "destination": "SWANSEA",
+    "departure": "15:36"
+  },
+  "V03561": {
+    "headcode": "1Z46",
+    "serviceGroup": "EF02",
+    "origin": "CMTHN",
+    "destination": "EUSTON",
+    "departure": "11:27"
+  },
+  "V03573": {
+    "headcode": "1Z34",
+    "serviceGroup": "EF02",
+    "origin": "SWANSEA",
+    "destination": "EUSTON",
+    "departure": "06:26"
+  },
+  "V03580": {
+    "headcode": "1D43",
+    "serviceGroup": "EF05",
+    "origin": "RDNGSTN",
+    "destination": "OXFD",
+    "departure": "22:18"
+  },
+  "V34399": {
+    "headcode": "2E34",
+    "serviceGroup": "EF11",
+    "origin": "EXMOUTH",
+    "destination": "EXETRSD",
+    "departure": "20:25"
+  },
+  "V34403": {
+    "headcode": "1Z93",
+    "serviceGroup": "EF01",
+    "origin": "EUSTON",
+    "destination": "BRSTLTM",
+    "departure": "19:52"
+  },
+  "V34405": {
+    "headcode": "1Z91",
+    "serviceGroup": "EF01",
+    "origin": "EUSTON",
+    "destination": "BRSTLTM",
+    "departure": "18:53"
+  },
+  "V34407": {
+    "headcode": "1Z89",
+    "serviceGroup": "EF01",
+    "origin": "EUSTON",
+    "destination": "BRSTLTM",
+    "departure": "17:52"
+  },
+  "V34408": {
+    "headcode": "1Z88",
+    "serviceGroup": "EF01",
+    "origin": "BRSTLTM",
+    "destination": "EUSTON",
+    "departure": "15:00"
+  },
+  "V34410": {
+    "headcode": "1Z86",
+    "serviceGroup": "EF01",
+    "origin": "WSMARE",
+    "destination": "EUSTON",
+    "departure": "13:26"
+  },
+  "V34413": {
+    "headcode": "1Z83",
+    "serviceGroup": "EF01",
+    "origin": "EUSTON",
+    "destination": "BRSTLTM",
+    "departure": "14:53"
+  },
+  "V34416": {
+    "headcode": "1Z80",
+    "serviceGroup": "EF01",
+    "origin": "BRSTLTM",
+    "destination": "EUSTON",
+    "departure": "11:00"
+  },
+  "V34417": {
+    "headcode": "1Z79",
+    "serviceGroup": "EF01",
+    "origin": "EUSTON",
+    "destination": "BRSTLTM",
+    "departure": "12:53"
+  },
+  "V34418": {
+    "headcode": "1Z78",
+    "serviceGroup": "EF01",
+    "origin": "WSMARE",
+    "destination": "EUSTON",
+    "departure": "09:29"
+  },
+  "V34422": {
+    "headcode": "1Z74",
+    "serviceGroup": "EF01",
+    "origin": "TAUNTON",
+    "destination": "EUSTON",
+    "departure": "06:54"
+  },
+  "V34425": {
+    "headcode": "1Z71",
+    "serviceGroup": "EF01",
+    "origin": "EUSTON",
+    "destination": "BRSTLTM",
+    "departure": "08:53"
+  },
+  "V34427": {
+    "headcode": "1Z69",
+    "serviceGroup": "EF01",
+    "origin": "EUSTON",
+    "destination": "BRSTLTM",
+    "departure": "07:52"
+  },
+  "V34428": {
+    "headcode": "1Z68",
+    "serviceGroup": "EF01",
+    "origin": "BRSTLTM",
+    "destination": "EUSTON",
+    "departure": "04:53"
+  },
+  "V34440": {
+    "headcode": "1Z55",
+    "serviceGroup": "EF02",
+    "origin": "EUSTON",
+    "destination": "SWANSEA",
+    "departure": "19:39"
+  },
+  "V34462": {
+    "headcode": "1Z44",
+    "serviceGroup": "EF02",
+    "origin": "SWANSEA",
+    "destination": "EUSTON",
+    "departure": "11:22"
+  },
+  "V34464": {
+    "headcode": "1Z43",
+    "serviceGroup": "EF02",
+    "origin": "EUSTON",
+    "destination": "SWANSEA",
+    "departure": "13:36"
+  },
+  "V34476": {
+    "headcode": "1Z37",
+    "serviceGroup": "EF02",
+    "origin": "EUSTON",
+    "destination": "CMTHN",
+    "departure": "10:36"
+  },
+  "V34493": {
+    "headcode": "1Z28",
+    "serviceGroup": "EF13",
+    "origin": "BRSTLTM",
+    "destination": "CRDFCEN",
+    "departure": "19:58"
   }
 }
